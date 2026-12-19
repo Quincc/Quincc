@@ -11,6 +11,15 @@
 
 ## Навыки
 
+- [![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+- [![FastAPI](https://img.shields.io/badge/FastAPI-006B5F?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+- [![Flask](https://img.shields.io/badge/Flask-222222?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+- [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+- [![Redis](https://img.shields.io/badge/Redis-A32422?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
+- [![Docker Compose](https://img.shields.io/badge/Docker%20Compose-126DA8?style=for-the-badge&logo=docker&logoColor=white)](https://docs.docker.com/compose/)
+- [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+- [![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/languages/csharp)
+
 **Языки:** Python, SQL, TypeScript, JavaScript, C#, C++ (базовый)
 
 **Бэкенд:** FastAPI, Flask, Pydantic, SQLAlchemy, SQLModel, Alembic, REST API, вебхуки
